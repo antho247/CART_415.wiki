@@ -9,7 +9,7 @@ _After completing the first rough prototype altering lights and camera. I was ab
 _Having researched relevant references, I now know what direction I want this game to go towards. Looking up ‘scare’ techniques and ways to change the setting in a game brought me to the idea of having a night mode. Create this sense of obstacle and insecurity in that the players no longer have to worry about their opponent but about moving through the map in darkness with only a few spotlights projecting an interesting texture. With this, players can also choose to go full stealth mode and have their health slider and headlights disabled. Adding this, I was thinking to myself, it might be possible that a player will want to hide his health in an attempt to completely hide himself._
 
 ## 2018-02-01: Creating Final TANKS: Darkness Falls- Lights, Camera 
-_
+_The final product is due, I have received feedback from a few people and adding triggers came up many times. The idea is that the night mode has to be in gameplay._
 
 
 
