@@ -8,6 +8,11 @@ _After completing the first rough prototype altering lights and camera. I was ab
 
 _Having researched relevant references, I now know what direction I want this game to go towards. Looking up ‘scare’ techniques and ways to change the setting in a game brought me to the idea of having a night mode. Create this sense of obstacle and insecurity in that the players no longer have to worry about their opponent but about moving through the map in darkness with only a few spotlights projecting an interesting texture. With this, players can also choose to go full stealth mode and have their health slider and headlights disabled. Adding this, I was thinking to myself, it might be possible that a player will want to hide his health in an attempt to completely hide himself._
 
+## 2018-02-01: Creating Final TANKS: Darkness Falls- Lights, Camera 
+_
+
+
+
 ## 2018-02-05: Final TANKS: Darkness Falls- Lights, Camera 
 _The prototype is now complete and is a final version. Upon handing in my first prototype, I realized it was visually more complete than mechanically. Having my night mode option available as a button I realized that the players might not interact with it as much as I hoped. I also asked myself some questions on some of the inputs implemented; Does this on/off switch really alter the game? Therefore, I removed the canvas or ‘health slider’ on/off switch given it was also difficult to see the tanks in complete darkness. As for all the switches, I decided to keep them in, although implement them into the gameplay; triggers. Therefore, I added glowing, floating objects that trigger them modes._
 
