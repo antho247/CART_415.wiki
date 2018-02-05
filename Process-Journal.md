@@ -1,4 +1,4 @@
-# Process Journal
+# Process Journal: Lights, Camera
 
 ## 2018-01-15: Creating TANKS! Prototype 1- Lights, Camera 
 _Coming from someone who has very few experience with Unity, altering this game might be a challenge for me. Although I do have some experience in coding and usually find myself altering games quite often, so this should be fun. Thinking about lights and camera, I first think about changing the the directional lights position and intensity, in an attempt to create a different atmosphere, possibly create a sunset vibe. As far as the camera, its hard to say what ill be able to do with it given my Unity experience, so it will be a lot of trial and error._
