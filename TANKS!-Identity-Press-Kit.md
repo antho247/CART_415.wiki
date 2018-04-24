@@ -1,7 +1,7 @@
 # TANKS! _IDENTITY_
 
 ## Play the Game
-
+Download and Play on [itch.io]()
 
 ## General Info
 - Developper: [Anthony Dupont](https://www.anthonydupont3d.com/)
@@ -10,7 +10,7 @@
 - Price: $0.00
 
 ## Description
-TANKS! _IDENTITY_ explores the idea of game altering while keeping the game's origins. With 3 different iterations, TANKS! _IDENTITY_ displays what its like to alter the games core aspects such as; Lights, Camera, Sound, and Level Art. The result? 3 TANKS! games different from one another following the idea of how one would personify a tank and the environment it's in. 
+TANKS! _IDENTITY_ explores the idea of game altering starting with the game's origins. With 3 different iterations, TANKS! _IDENTITY_ displays what its like to alter the games core aspects such as; Lights, Camera, Sound, and Level Art. The result? 3 'TANKS!' games all different from one another following the idea of how one would personify a tank given the environment it's in. Each iteration sets the player in a new experience all while showing them a game they can recognize. 
 
 ## The Games
 
