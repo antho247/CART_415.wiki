@@ -1,7 +1,7 @@
 # TANKS! _IDENTITY_
 
 ## Play the Game
-Download and Play on [itch.io]()
+Download on [itch.io](https://antodup.itch.io/tanks-identity)
 
 ## General Info
 - Developper: [Anthony Dupont](https://www.anthonydupont3d.com/)
