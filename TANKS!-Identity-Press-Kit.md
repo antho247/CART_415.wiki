@@ -9,6 +9,9 @@ Download on [itch.io](https://antodup.itch.io/tanks-identity)
 - Platform: Mac OSX
 - Price: $0.00
 
+## Game Trailer
+![](https://www.youtube.com/watch?v=CEGfFZPO7E4&feature=youtu.be)
+
 ## Description
 TANKS! _IDENTITY_ explores the idea of game altering starting with the game's origins. With 3 different iterations, TANKS! _IDENTITY_ displays what its like to alter the games core aspects such as; Lights, Camera, Sound, and Level Art. The result? 3 'TANKS!' games all different from one another following the idea of how one would personify a tank given the environment it's in. Each iteration sets the player in a new experience all while showing them a game they can recognize. 
 
