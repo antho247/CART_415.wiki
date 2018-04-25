@@ -37,7 +37,7 @@ In detail, I wanted to approach each iteration without completely changing the g
 
 ## Credits
 - Anthony Dupont: Developper, Video Montage
-- Matthew Dessner: Game Trailer Background Song
+- Sombra: Game Trailer Background Song
 - Pippin Barr: Course Instructor
 - Unity 3D: Unity TANKS! Tutorial
 
