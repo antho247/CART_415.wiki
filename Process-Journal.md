@@ -34,6 +34,10 @@ _I have started the the prototype and have even got it tested by a few classmate
 ## 2018-03-19: Final Super TANK Bros.
 _The Final iteration of TANKS 3D models is finished. Personally, I believe it was a bigger success than the last iteration. Although I still would’ve wished to add more features to make it juicier. In terms of challenges, I did run into a few though was able to find alternative solutions. My biggest challenge was to include damage to the shell that the tank fires. For some reason, I was not capable of adding fire power to the shell therefore destruction of obstacles could not happen. Therefore, I had to swap the controllable cannon and remove any shooting ability. The goal of the game to simply make it to the end of the course, as in a most Super Mario levels. If the player falls off, they simply start back from the beginning. The level includes moving platforms, obstacles, disappearing platforms, and many more things that are designed to possibly throw the player into the water._
 
+## 2018-04-19: TANKS! IDENTITY.
+_The end result is finished and the game is ready to be released. Going through these exercises has been a great learning experience and has helped me understand some of Unity's core aspects a little better. The final version is a combination of all 3 iterations. Each iteration is also available through a main menu which is accessible at any time during any game by pressing the key "M". Coming up with the title was about finding the right words in representing my games as a whole. I noticed that though my games all different in many ways, the main idea is for the players to give the tanks an identity given the environment it is in. Were the tanks meant to destroy each other? Are they used as a vehicle of exploration? The players can decide._
+
+
 
 
 
